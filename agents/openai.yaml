@@ -1,0 +1,4 @@
+interface:
+  display_name: "TT-MVJ"
+  short_description: "从歌曲研究与歌词安全切分，到音乐视觉提案、分镜和逐片 Seedance 提示词"
+  default_prompt: "使用 $tt-mvj 为我上传的歌曲建立音乐视觉项目，并推荐下一步。"
